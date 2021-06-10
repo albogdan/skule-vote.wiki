@@ -1,0 +1,6 @@
+* [Home](https://github.com/albogdan/skule-vote/wiki)
+* [Getting Started](https://github.com/albogdan/skule-vote/wiki/Getting-Started)
+* [Unit Testing](https://github.com/albogdan/skule-vote/wiki/Unit-Testing)
+* [Working with the Admin Site](https://github.com/albogdan/skule-vote/wiki/Working-with-the-Admin-Site)
+* [Frontend](https://github.com/albogdan/skule-vote/wiki/Frontend)  
+* [Deployment](https://github.com/albogdan/skule-vote/wiki/Deployment)
