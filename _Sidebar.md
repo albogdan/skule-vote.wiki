@@ -4,4 +4,4 @@
 * [Working with the Admin Site](https://github.com/albogdan/skule-vote/wiki/Working-with-the-Admin-Site)
 * [Frontend](https://github.com/albogdan/skule-vote/wiki/Frontend)  
 * [Deployment](https://github.com/albogdan/skule-vote/wiki/Deployment)
-   * [First Time Setup](https://github.com/albogdan/skule-vote/wiki/First-Time-Setup)
+   * [First Time Infrastructure Setup](https://github.com/albogdan/skule-vote/wiki/First-Time-Infrastructure-Setup)
