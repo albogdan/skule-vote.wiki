@@ -1,4 +1,4 @@
-# Initial Dry Setup
+# Initial Infrastructure Setup
 The following sections are for setting up the AWS services from a dry state - which we define as a state where none of these instances are created or running. They should be done in order.
 
 1. [Creating IAM Roles](#creating-iam-roles)
