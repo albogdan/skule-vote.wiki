@@ -5,3 +5,4 @@
 * [Frontend](https://github.com/albogdan/skule-vote/wiki/Frontend)  
 * [Deployment](https://github.com/albogdan/skule-vote/wiki/Deployment)
    * [First Time Infrastructure Setup](https://github.com/albogdan/skule-vote/wiki/First-Time-Infrastructure-Setup)
+   * [First EC2 Software Setup](https://github.com/albogdan/skule-vote/wiki/First-EC2-Software-Setup)
