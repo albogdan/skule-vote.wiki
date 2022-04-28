@@ -1,7 +1,6 @@
 ## Frontend
 
 1. [Styling](#styling)
-2. [Media Queries and Responsiveness](#media-queries-and-responsiveness)
 
 ### Styling
 
