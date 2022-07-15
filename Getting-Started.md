@@ -128,15 +128,11 @@ $ python manage.py createsuperuser
 Once a superuser is created (and the Django dev server is running), you can log in to the admin site at `http://localhost:8000/admin`. Note that creating a superuser does not give it a first or last name, so you should set those from the admin site otherwise some parts of the site may behave weird.
 
 ## File Structure
-The top level [hackathon_site](hackathon_site) folder contains the Django project that encapsulates this template.
+The top level [skule_vote](skule_vote) folder contains the Django project that encapsulates this template.
 
-The main project configs are in [hackathon_site/hackathon_site](hackathon_site/hackathon_site), including the main settings file [settings/\_\_init__.py](hackathon_site/hackathon_site/settings/__init__.py) and top-level URL config.
+The main project configs are in [skule_vote/skule_vote](skule_vote/skule_vote), including the main settings file [settings/\_\_init__.py](skule_vote/skule_vote/settings/__init__.py) and top-level URL config.
 
-The [dashboard](hackathon_site/dashboard) app contains the React project for the inventory management and hardware sign-out platform.
-
-The [event](hackathon_site/event) app contains the public-facing templates for the landing page.
-
-The [registration](hackathon_site/registration) app contains models, forms, and templates for user registration, including signup and application templates. Since these templates are similar to the landing page, they may extend templates and use static files from the `event` app. 
+The [ui](skule_vote/frontend/ui) app contains the React project for the website.
 
 ### Templates and Creating Static Files
 Templates served from Django can be placed in any app. We use the default Django Template Language. Within each app, templates must be placed in a folder called `templates/` (i.e., the full path will be `skule_vote/<app_name>/templates/`). Templates can then be referenced in views as `<app_name>/your_template.html`.
