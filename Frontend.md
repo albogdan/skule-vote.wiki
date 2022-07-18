@@ -1,21 +1,22 @@
 ## Frontend
 
-1. [Styling](#styling)
-1. [Styling](#styling)
+1. [File Structure](#file-structure)
+2. [Developing](#developing)
+3. [Styling](#styling)
 
-### Developing
+### File Structure
 The UI app is found at `skule_vote/frontend/ui`. The app is structured as follows:
+- `/assets`: helpers for styling and testing
 - `/components`: every component and their respective unit tests
 - `/fonts`: contains `.otf` files of our font, which we store and render on the app ourselves to ensure that Mac and Windows users see the exact same font (the OS' have different variations of Gill Sans)
 - `/hooks`: all hooks used by the site and their respective unit tests
 - `/images`: stores all types of media
 - `/pages`: every page on the website and their respective unit tests
 
+### Developing
+Commands to start the app, run the linter, etc, can be found on the `\ui` [README](https://github.com/albogdan/skule-vote/tree/develop/skule_vote/frontend/ui) or [package.json](https://github.com/albogdan/skule-vote/blob/develop/skule_vote/frontend/ui/package.json#L25).
 
-https://github.com/albogdan/skule-vote/tree/develop/skule_vote/frontend/ui
-Within the UI app, contains
-
-skule_vote/frontend/ui/src/components
+Once the frontend and backend developer server are running, in order 
 
 ### Styling
 
