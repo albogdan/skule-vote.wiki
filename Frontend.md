@@ -2,7 +2,8 @@
 
 1. [File Structure](#file-structure)
 2. [Developing](#developing)
-3. [Styling](#styling)
+3. [Unit Tests](#unit-tests)
+4. [Styling](#styling)
 
 ### File Structure
 The UI app is found at `skule_vote/frontend/ui`. The app is structured as follows:
@@ -17,6 +18,15 @@ The UI app is found at `skule_vote/frontend/ui`. The app is structured as follow
 Commands to start the app, run the linter, etc, can be found on the `/ui` [README](https://github.com/albogdan/skule-vote/tree/develop/skule_vote/frontend/ui) or [package.json](https://github.com/albogdan/skule-vote/blob/develop/skule_vote/frontend/ui/package.json#L25).
 
 Once the frontend and backend developer server are running, in order QA the election site, you'll need to create a cookie to authenticate yourself, which is found at [localhost:8000/api/bypasscookie](http://localhost:8000/api/bypasscookie) (assuming the port you're using for the Django development server is 8000).
+
+### Unit Tests
+
+React tests are handled by [Jest](https://jestjs.io/). To run the full suite of React tests:
+
+```bash
+$ cd skule_vote/frontend/ui
+$ yarn test
+```
 
 ### Styling
 
