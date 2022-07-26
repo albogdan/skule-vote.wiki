@@ -16,7 +16,7 @@ The UI app is found at `skule_vote/frontend/ui`. The app is structured as follow
 ### Developing
 Commands to start the app, run the linter, etc, can be found on the `\ui` [README](https://github.com/albogdan/skule-vote/tree/develop/skule_vote/frontend/ui) or [package.json](https://github.com/albogdan/skule-vote/blob/develop/skule_vote/frontend/ui/package.json#L25).
 
-Once the frontend and backend developer server are running, in order 
+Once the frontend and backend developer server are running, in order QA the election site, you'll need to create a cookie to authenticate yourself which is found at [localhost:8000/api/bypasscookie](http://localhost:8000/api/bypasscookie) (assuming the port you're using for the Django development server is 8000).
 
 ### Styling
 
