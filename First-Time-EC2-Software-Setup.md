@@ -132,3 +132,11 @@ sudo certbot --nginx -d vote.skule.ca
 ```
 
 Replace `vote.skule.ca` with whatever domain you are hosting the site on.
+
+To recertify certbot if the certificate expires, just run
+
+```bash
+sudo certbot --nginx -d vote.skule.ca
+```
+
+If it doesn't work the first time, run it again. 
